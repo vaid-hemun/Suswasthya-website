@@ -204,6 +204,22 @@ import Img210 from '../../assets/images/Healthcare & Diagnostic Equipment/surger
 import Img211 from '../../assets/images/Healthcare & Diagnostic Equipment/ophthalmoscope.jpg'
 import Img212 from '../../assets/images/Healthcare & Diagnostic Equipment/ultrasound.jpg'
 
+import Img213 from "../../assets/images/Surgical Instruments & Examination Tools/bandage_scissors.jpg";
+import Img214 from "../../assets/images/Surgical Instruments & Examination Tools/cement_spatula.jpg";
+import Img215 from "../../assets/images/Surgical Instruments & Examination Tools/college_tweezers.jpg";
+import Img216 from "../../assets/images/Surgical Instruments & Examination Tools/composite_filling_instrument.jpg";
+import Img217 from "../../assets/images/Surgical Instruments & Examination Tools/dissecting_scissors.jpg";
+import Img218 from "../../assets/images/Surgical Instruments & Examination Tools/double_ended_probe.jpg";
+import Img219 from "../../assets/images/Surgical Instruments & Examination Tools/gold_handle_scissors.jpg";
+import Img220 from "../../assets/images/Surgical Instruments & Examination Tools/iris_scissors.jpg";
+import Img221 from "../../assets/images/Surgical Instruments & Examination Tools/mayo_scissors.jpg";
+import Img222 from "../../assets/images/Surgical Instruments & Examination Tools/metzenbaum_scissors.jpg";
+import Img223 from "../../assets/images/Surgical Instruments & Examination Tools/mouth_mirror.png";
+import Img224 from "../../assets/images/Surgical Instruments & Examination Tools/needle_holder.jpg";
+import Img225 from "../../assets/images/Surgical Instruments & Examination Tools/operating_scissors.jpg";
+import Img226 from "../../assets/images/Surgical Instruments & Examination Tools/periosteal_elevator.png";
+import Img227 from "../../assets/images/Surgical Instruments & Examination Tools/stitch_scissors.jpg";
+import Img228 from "../../assets/images/Surgical Instruments & Examination Tools/tenotomy_scissors.jpg";
 
 
 export const categories = [
@@ -523,13 +539,27 @@ export const categories = [
   },
   {
     id: "surgical-instruments",
-    name: "Surgical Instruments & Examination Tools",
-    description:"Professional-grade surgical instruments and diagnostic tools for precision and reliability in medical procedures.",
-    products: [
-     
-     { name: "Manual Blood Pressure Monitor (Sphygmomanometer Kit)", image: Img152 },
-     { name: "Dual Head Acoustic Stethoscope", image: Img153 }
-    ]
+  name: "Surgical Instruments & Examination Tools",
+  description:
+    "Professional-grade surgical instruments and diagnostic tools designed for precision, reliability, and efficient performance in clinical, dental, and healthcare procedures.",
+  products: [
+    { name: "Bandage Scissors", image: Img213 },
+    { name: "Cement Spatula", image: Img214 },
+    { name: "College Tweezers", image: Img215 },
+    { name: "Composite Filling Instrument", image: Img216 },
+    { name: "Dissecting Scissors", image: Img217 },
+    { name: "Double-Ended Dental Probe", image: Img218 },
+    { name: "Gold Handle Scissors", image: Img219 },
+    { name: "Iris Scissors", image: Img220 },
+    { name: "Mayo Scissors", image: Img221 },
+    { name: "Metzenbaum Scissors", image: Img222 },
+    { name: "Dental Mouth Mirror", image: Img223 },
+    { name: "Needle Holder", image: Img224 },
+    { name: "Operating Scissors", image: Img225 },
+    { name: "Periosteal Elevator", image: Img226 },
+    { name: "Stitch Scissors", image: Img227 },
+    { name: "Tenotomy Scissors", image: Img228 },
+  ],
   },
   {
     id: "hospital-furniture",
